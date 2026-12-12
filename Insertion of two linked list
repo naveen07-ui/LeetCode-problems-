@@ -1,0 +1,36 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+ 
+struct ListNode *getIntersectionNode(struct ListNode *headA, struct ListNode *headB  ) {
+    
+        
+    struct ListNode *p,*q ;
+
+     p = headA ;
+     q = headB ;
+
+     while(p != q)
+     {
+        if(!p)
+        p = headB ;
+
+        else
+        p = p->next ;
+
+
+        if(!q)
+        q = headA;
+        
+
+        else
+        q = q->next ;
+
+
+     } 
+     return p;
+}
